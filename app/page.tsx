@@ -30,45 +30,38 @@ const CODE_CARD = {
   role: "Security / AI / Data / SWE",
   gpa: "3.5",
   certs: ["Security+", "ISC2 CC"],
-  shipped: 6,
+  shipped: 8,
   status: "open to offers",
 };
 
 const STATS = [
   { value: "3.5", label: "GPA, MS Cybersecurity", color: "accent" },
-  { value: "6", label: "Tools shipped to production", color: "lime" },
+  { value: "8", label: "Tools shipped to production", color: "lime" },
   { value: "2", label: "Hackathon builds", color: "accent" },
   { value: "2", label: "Active certifications", color: "lime" },
 ] as const;
 
 const EXPERIENCE = [
   {
-    role: "Cybersecurity Analyst (Volunteer)",
+    role: "Cyber Security Analyst",
     org: "Community Dreams Foundation",
-    period: "Jul 2026 – Present",
+    period: "Aug 2026 – Present",
     description:
-      "Monitor and triage security findings for nonprofit infrastructure; built a GRC risk dashboard mapping live CVEs and SLA breaches to NIST CSF 2.0 and ISO 27001 controls.",
-  },
-  {
-    role: "HR & Documentation Volunteer",
-    org: "Community Dreams Foundation",
-    period: "2026 – Present",
-    description:
-      "Prepare employment and status documentation for volunteers and alumni — cross-functional work outside of a pure technical track.",
+      "Identified and remediated a critical Row Level Security privilege-escalation vulnerability in a Supabase-backed web application, hardening access controls over sensitive data; built a GRC risk dashboard mapping live CVEs and SLA breaches to NIST CSF 2.0 and ISO 27001 controls. Define access privileges and resource protections aligned with NIST SP 800-53, monitor systems and audit logs for anomalies, and support the HR team with employment and offboarding documentation for volunteers and alumni.",
   },
   {
     role: "AIML Intern",
     org: "Gujarat Technological University — IDEA Lab",
     period: "Jan 2024 – Apr 2024",
     description:
-      "Monitored performance logs and system data to identify anomalies, ensuring reliability and integrity across production systems; maintained structured database records with strict data integrity controls, generating analytical reports to support operational decision-making.",
+      "Built three custom CNN architectures with TensorFlow, Keras, and OpenCV, reaching 97% facial emotion recognition accuracy across 7 classes; tuned hyperparameters and applied the Adam optimizer on GPU, cutting training time by ~40%. Processed and labeled 20,000+ images and validated performance with real-time webcam inference.",
   },
   {
-    role: "Software Application Development Intern",
+    role: "Java Software Developer",
     org: "WeTheDevelopers",
-    period: "Jul 2023 – Aug 2023",
+    period: "Jul 2023",
     description:
-      "Identified and resolved system inconsistencies through code reviews and log-based performance analysis prior to deployment; analyzed datasets to identify anomalies and performance trends, documenting findings for cross-functional stakeholders.",
+      "Designed and built a full-stack desktop Photo Gallery app in Java and JavaFX, cutting local disk usage by ~30% through optimized MySQL storage logic; built a JDBC/MySQL database layer that reduced average query response time by ~25% through structured indexing. Delivered a modular, OOP-based codebase in NetBeans, reducing bug resolution time during testing by ~20%.",
   },
 ] as const;
 
@@ -104,6 +97,22 @@ const PROJECTS = [
     description:
       "A live dashboard tracking CVEs, MTTR, and SLA breaches, mapped to NIST CSF 2.0 and ISO 27001 controls.",
     href: "https://github.com/pateldarshil8/GRC-Risk-Dashboard",
+  },
+  {
+    title: "AegisGuard",
+    tag: "Windows · Security Suite",
+    tagColor: "accent",
+    description:
+      "Endpoint security suite for Windows 10/11 — malware scanning, process and network monitoring, one-click firewall and hardening fixes, with a signature-verified auto-updating installer.",
+    href: "https://github.com/pateldarshil8/AegisGuard",
+  },
+  {
+    title: "AD Access Auditor",
+    tag: "Python · NIST 800-53",
+    tagColor: "lime",
+    description:
+      "Rule-based Active Directory access review tool that flags stale accounts, privileged group sprawl, and least-privilege violations, mapping every finding to a NIST SP 800-53 control.",
+    href: "https://github.com/pateldarshil8/AD-Access-Auditor",
   },
 ] as const;
 
