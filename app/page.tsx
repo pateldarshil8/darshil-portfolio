@@ -103,7 +103,7 @@ const PROJECTS = [
     tagColor: "lime",
     description:
       "A live dashboard tracking CVEs, MTTR, and SLA breaches, mapped to NIST CSF 2.0 and ISO 27001 controls.",
-    href: "https://github.com/pateldarshil8",
+    href: "https://github.com/pateldarshil8/GRC-Risk-Dashboard",
   },
 ] as const;
 
